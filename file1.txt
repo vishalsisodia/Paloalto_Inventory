@@ -1,2 +1,0 @@
-This is the first content in file1.
-I am adding something via github
